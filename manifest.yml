@@ -7,7 +7,8 @@ id: HalfHideIsland
 name: HalfHideIsland
 description: 为ClassIsland添加与CW相同的半隐藏功能！
 entranceAssembly: "HalfHideIsland.dll"
-version: 1.0.0.2
+version: 1.0.0.3
 apiVersion: 2.0.0.0
+url: https://github.com/Eason-2012/HalfHideIsland
 author: Eason-2012
 icon: icon.png
